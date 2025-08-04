@@ -1,0 +1,19 @@
+No, no todos los nodos en una red neuronal son **perceptrones**. Vamos a aclarar algunos conceptos clave:
+
+1. **Perceptrón**:
+	Es un tipo específico de nodo que se utiliza en redes neuronales artificiales, 
+particularmente en las primeras generaciones de estas redes.
+Un perceptrón toma varias entradas, las pondera (multiplicándolas por un peso), 
+suma las ponderaciones y luego aplica una función de activación (como la función escalón) para producir una salida.
+
+2. **Nodo en una red neuronal**:
+Los nodos en redes neuronales modernas (como las redes neuronales profundas) no se limitan a ser perceptrones simples.
+En cambio, son unidades más generales que pueden aplicar diferentes funciones de activación
+(como la función sigmoide, ReLU, tanh, etc.).
+Estos nodos realizan cálculos más complejos que los perceptrones originales.
+
+En resumen, un **perceptrón** es un tipo específico de nodo, pero no todos los nodos 
+en una red neuronal son perceptrones. 
+Las redes neuronales modernas utilizan nodos con diferentes tipos de funciones de activación 
+y configuraciones más avanzadas.
+
